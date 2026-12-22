@@ -1,0 +1,1059 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>主播视频网站_高清直播回放_主播才艺短视频平台</title>
+<meta name="description" content="主播视频网站提供高清直播回放、才艺短视频与主播个人主页，支持分类筛选、弹幕互动与多端流畅播放，帮助观众快速找到优质主播内容。">
+<meta name="keywords" content="主播视频网站,高清直播回放,主播才艺短视频,主播个人主页">
+<meta name="author" content="主播视频网站">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.zhubo-video.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="主播视频网站_高清直播回放_主播才艺短视频平台">
+<meta property="og:description" content="高清直播回放与主播才艺短视频聚合平台，分类筛选、收藏关注、弹幕互动一步到位。">
+<meta property="og:image" content="https://images.unsplash.com/photo-1590602847861-f357a9332bbc?auto=format&fit=crop&w=1200&q=80">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "主播视频网站",
+  "url": "https://www.zhubo-video.example/",
+  "description": "主播视频网站聚合高清直播回放、主播才艺短视频与主播个人主页内容。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.zhubo-video.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "主播视频网站",
+  "url": "https://www.zhubo-video.example/",
+  "logo": "https://www.zhubo-video.example/logo.png",
+  "sameAs": ["https://weibo.example/zhubovideo","https://bilibili.example/zhubovideo"]
+}
+</script>
+<style>
+:root{
+  --primary:#2f4bd6;
+  --primary-dark:#1f35a8;
+  --primary-light:#e8ecff;
+  --accent:#f2664a;
+  --accent-soft:#fff0ec;
+  --ink:#141a2e;
+  --ink-soft:#3c4460;
+  --muted:#6a7290;
+  --line:#e3e7f2;
+  --bg:#f6f8fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 26px rgba(20,26,46,.08);
+  --shadow-hover:0 16px 38px rgba(20,26,46,.16);
+  --max:1200px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{padding-left:1.15rem}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em}
+h2{font-size:clamp(1.5rem,2.6vw,2.05rem);letter-spacing:.01em}
+h3{font-size:clamp(1.1rem,1.8vw,1.3rem)}
+p{margin:0 0 1em}
+.container{width:100%;max-width:var(--max);margin:0 auto;padding:0 clamp(14px,3vw,32px)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+::selection{background:var(--primary-light);color:var(--primary-dark)}
+
+/* ===== Header ===== */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,248,252,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;gap:clamp(10px,2vw,28px);
+  min-height:66px;
+}
+.logo{
+  display:flex;align-items:center;gap:.5rem;
+  font-weight:800;font-size:clamp(1.05rem,2vw,1.28rem);
+  color:var(--primary-dark);letter-spacing:.02em;white-space:nowrap;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--primary),#6f86ff 55%,var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:700;
+  box-shadow:0 6px 14px rgba(47,75,214,.32);
+}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  padding:.5rem .7rem;cursor:pointer;color:var(--ink);
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--ink);margin:4px 0;border-radius:2px;transition:.25s}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+.main-nav{margin-left:auto}
+.main-nav ul{display:flex;gap:clamp(4px,1.4vw,20px);list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:.45rem .6rem;border-radius:10px;
+  font-size:.94rem;color:var(--ink-soft);font-weight:500;
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a.active{background:var(--primary-light);color:var(--primary-dark)}
+.header-cta{
+  background:var(--primary);color:#fff;border:none;border-radius:12px;
+  padding:.55rem 1.1rem;font-size:.92rem;font-weight:600;cursor:pointer;
+  transition:transform .18s,background .2s,box-shadow .2s;
+  box-shadow:0 6px 16px rgba(47,75,214,.28);white-space:nowrap;
+}
+.header-cta:hover{background:var(--primary-dark);transform:translateY(-2px)}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 82% -10%,rgba(111,134,255,.30),transparent 60%),
+    radial-gradient(600px 360px at 6% 110%,rgba(242,102,74,.20),transparent 62%),
+    linear-gradient(160deg,#f9faff 0%,#eef2ff 55%,#f6f8fc 100%);
+  padding:clamp(34px,5vw,72px) 0 clamp(30px,4vw,56px);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(20px,4vw,48px);align-items:center}
+.hero-tag{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:#fff;border:1px solid var(--line);color:var(--primary-dark);
+  padding:.34rem .85rem;border-radius:999px;font-size:.82rem;font-weight:600;
+  box-shadow:var(--shadow);margin-bottom:1rem;
+}
+.hero-tag i{width:8px;height:8px;border-radius:50%;background:var(--accent);display:inline-block}
+.hero h1{
+  font-size:clamp(1.85rem,4.1vw,3rem);font-weight:800;letter-spacing:-.01em;
+  margin-bottom:.5em;
+}
+.hero h1 em{font-style:normal;color:var(--primary);}
+.hero-lead{font-size:clamp(1rem,1.5vw,1.1rem);color:var(--ink-soft);max-width:46ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.3rem}
+.btn{
+  border-radius:12px;padding:.72rem 1.35rem;font-weight:600;font-size:.95rem;
+  cursor:pointer;border:1px solid transparent;transition:all .2s;display:inline-flex;
+  align-items:center;gap:.5rem;
+}
+.btn-primary{background:var(--primary);color:#fff;box-shadow:0 10px 22px rgba(47,75,214,.28)}
+.btn-primary:hover{background:var(--primary-dark);transform:translateY(-2px)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--primary);color:var(--primary-dark);transform:translateY(-2px)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:clamp(14px,3vw,34px);margin-top:1.8rem;padding-top:1.2rem;border-top:1px dashed var(--line)}
+.hero-stats div strong{display:block;font-size:clamp(1.15rem,2.2vw,1.5rem);color:var(--primary-dark)}
+.hero-stats div span{font-size:.82rem;color:var(--muted)}
+.hero-media{position:relative}
+.hero-media img{
+  border-radius:22px;box-shadow:var(--shadow-hover);border:5px solid #fff;
+  aspect-ratio:4/3;object-fit:cover;
+}
+.hero-badge{
+  position:absolute;right:-6px;bottom:-14px;background:#fff;border-radius:14px;
+  padding:.65rem .9rem;box-shadow:var(--shadow);display:flex;align-items:center;gap:.6rem;
+  font-size:.82rem;font-weight:600;border:1px solid var(--line);
+}
+.hero-badge b{color:var(--accent);font-size:1.05rem}
+
+/* ===== Section base ===== */
+section{padding:clamp(34px,4.6vw,66px) 0}
+.section-head{max-width:60ch;margin-bottom:clamp(18px,2.4vw,30px)}
+.section-head .eyebrow{
+  font-size:.8rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--primary);display:block;margin-bottom:.4rem;
+}
+.section-head p{color:var(--muted);margin:0}
+.panel{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);border:1px solid var(--line)}
+
+/* ===== Search & Filter ===== */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;
+  padding:clamp(12px,2vw,18px);margin-bottom:clamp(16px,2.4vw,24px);
+  border-radius:var(--radius);background:var(--card);box-shadow:var(--shadow);border:1px solid var(--line);
+}
+.search-box{position:relative;flex:1 1 240px;min-width:200px}
+.search-box input{
+  width:100%;padding:.68rem 2.5rem .68rem 1rem;border-radius:12px;
+  border:1px solid var(--line);font-size:.95rem;color:var(--ink);background:#fbfcff;
+  transition:border .2s,box-shadow .2s;
+}
+.search-box input:focus{border-color:var(--primary);box-shadow:0 0 0 4px rgba(47,75,214,.12);outline:none}
+.search-box::after{content:"🔍";position:absolute;right:.8rem;top:50%;transform:translateY(-50%);font-size:.9rem;opacity:.6}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.42rem .85rem;border-radius:999px;font-size:.84rem;font-weight:600;cursor:pointer;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--primary);color:var(--primary-dark)}
+.chip.active{background:var(--primary);border-color:var(--primary);color:#fff;box-shadow:0 6px 14px rgba(47,75,214,.24)}
+.result-hint{font-size:.85rem;color:var(--muted);margin:0 0 .8rem}
+
+/* ===== Video grid ===== */
+.video-grid{
+  display:grid;gap:clamp(14px,2vw,22px);
+  grid-template-columns:repeat(auto-fill,minmax(258px,1fr));
+}
+.video-card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);box-shadow:var(--shadow);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.video-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#cfd8ff}
+.thumb{position:relative;aspect-ratio:16/10;overflow:hidden;background:#dfe4f5}
+.thumb img{width:100%;height:100%;object-fit:cover;transition:transform .45s}
+.video-card:hover .thumb img{transform:scale(1.06)}
+.thumb .dur{
+  position:absolute;right:.55rem;bottom:.55rem;background:rgba(15,20,38,.78);color:#fff;
+  font-size:.72rem;padding:.12rem .45rem;border-radius:6px;font-weight:600;
+}
+.thumb .cat{
+  position:absolute;left:.55rem;top:.55rem;background:rgba(255,255,255,.92);
+  color:var(--primary-dark);font-size:.72rem;font-weight:700;padding:.14rem .5rem;border-radius:6px;
+}
+.thumb .live{
+  position:absolute;left:.55rem;top:.55rem;background:var(--accent);color:#fff;
+  font-size:.72rem;font-weight:700;padding:.14rem .5rem;border-radius:6px;
+}
+.card-body{padding:.9rem 1rem 1rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:1rem;margin-bottom:.35rem}
+.card-meta{font-size:.8rem;color:var(--muted);display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:.6rem}
+.card-desc{font-size:.86rem;color:var(--ink-soft);margin-bottom:.85rem;flex:1}
+.card-actions{display:flex;align-items:center;gap:.5rem;flex-wrap:wrap}
+.act{
+  border:1px solid var(--line);background:#fbfcff;color:var(--ink-soft);
+  border-radius:9px;padding:.32rem .65rem;font-size:.8rem;font-weight:600;cursor:pointer;
+  transition:all .2s;display:inline-flex;align-items:center;gap:.32rem;
+}
+.act:hover{border-color:var(--primary);color:var(--primary-dark)}
+.act.liked{background:var(--accent-soft);border-color:#f7b3a4;color:#c43f24}
+.act.saved{background:var(--primary-light);border-color:#bac6ff;color:var(--primary-dark)}
+.act[data-copy].copied{background:#e6f7ee;border-color:#a8e0c0;color:#187a4d}
+.empty-state{
+  grid-column:1/-1;text-align:center;padding:2.6rem 1rem;color:var(--muted);
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fbfcff;
+}
+
+/* ===== Hosts ===== */
+.host-list{
+  display:grid;gap:clamp(14px,2vw,20px);
+  grid-template-columns:repeat(auto-fill,minmax(230px,1fr));
+}
+.host-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem;text-align:center;box-shadow:var(--shadow);
+  transition:transform .22s,box-shadow .22s;
+}
+.host-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover)}
+.host-card img{
+  width:88px;height:88px;border-radius:50%;object-fit:cover;margin:0 auto .7rem;
+  border:3px solid var(--primary-light);
+}
+.host-card h3{font-size:1rem;margin-bottom:.2rem}
+.host-card .role{font-size:.8rem;color:var(--primary);font-weight:600;margin-bottom:.5rem}
+.host-card p{font-size:.85rem;color:var(--muted);margin-bottom:.8rem}
+.host-tags{display:flex;justify-content:center;gap:.4rem;flex-wrap:wrap}
+.host-tags span{font-size:.74rem;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:.1rem .6rem;color:var(--ink-soft)}
+
+/* ===== Facts / numbers ===== */
+.stats-band{
+  display:grid;gap:clamp(12px,2vw,22px);
+  grid-template-columns:repeat(auto-fit,minmax(170px,1fr));
+}
+.stat{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.1rem;box-shadow:var(--shadow);text-align:center;
+}
+.stat strong{display:block;font-size:clamp(1.4rem,2.8vw,1.9rem);color:var(--primary-dark);line-height:1.2}
+.stat span{font-size:.84rem;color:var(--muted)}
+
+/* ===== Two column text ===== */
+.two-col{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(20px,3.4vw,44px);align-items:start}
+.prose p{color:var(--ink-soft)}
+.prose h3{margin-top:1.4rem}
+.checklist{list-style:none;padding:0;margin:0;display:grid;gap:.7rem}
+.checklist li{
+  display:flex;gap:.7rem;align-items:flex-start;background:var(--card);
+  border:1px solid var(--line);border-radius:12px;padding:.75rem .95rem;
+  box-shadow:var(--shadow);font-size:.9rem;color:var(--ink-soft);
+}
+.checklist li::before{
+  content:"✓";flex:0 0 auto;width:22px;height:22px;border-radius:50%;
+  background:var(--primary-light);color:var(--primary-dark);display:grid;place-items:center;
+  font-size:.78rem;font-weight:800;margin-top:.15rem;
+}
+
+/* ===== FAQ ===== */
+.faq{display:grid;gap:.7rem;max-width:900px}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:.95rem 1.1rem;font-size:.98rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q .plus{flex:0 0 auto;color:var(--primary);font-size:1.15rem;transition:transform .25s}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.faq-item.open .faq-a{padding-bottom:1rem}
+.faq-a p{font-size:.9rem;color:var(--ink-soft);margin:0}
+
+/* ===== CTA band ===== */
+.cta-band{
+  background:linear-gradient(135deg,var(--primary) 0%,#4a63e8 50%,#2f4bd6 100%);
+  color:#fff;border-radius:22px;padding:clamp(24px,3.6vw,44px);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:clamp(18px,3vw,40px);
+  align-items:center;box-shadow:0 18px 44px rgba(47,75,214,.32);
+  position:relative;overflow:hidden;
+}
+.cta-band::after{
+  content:"";position:absolute;right:-60px;top:-60px;width:240px;height:240px;
+  border-radius:50%;background:rgba(255,255,255,.12);
+}
+.cta-band h2{color:#fff;margin-bottom:.4em}
+.cta-band p{color:rgba(255,255,255,.88);margin-bottom:0}
+.cta-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.cta-form input{
+  flex:1 1 180px;padding:.75rem .9rem;border-radius:12px;border:none;font-size:.95rem;
+  background:rgba(255,255,255,.95);color:var(--ink);
+}
+.cta-form button{
+  background:var(--accent);color:#fff;border:none;border-radius:12px;padding:.75rem 1.3rem;
+  font-weight:700;cursor:pointer;transition:transform .18s,background .2s;font-size:.95rem;
+}
+.cta-form button:hover{background:#dd5133;transform:translateY(-2px)}
+
+/* ===== Footer ===== */
+.site-footer{background:#101736;color:#c3c9e0;padding:clamp(30px,4vw,52px) 0 1.5rem;margin-top:clamp(30px,4vw,60px)}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:clamp(18px,3vw,36px)}
+.site-footer h4{color:#fff;font-size:.95rem;margin-bottom:.8rem}
+.site-footer p{font-size:.86rem;color:#98a1c0}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.42rem}
+.site-footer a{font-size:.86rem;color:#c3c9e0;transition:color .2s}
+.site-footer a:hover{color:#fff;text-decoration:underline}
+.footer-bottom{
+  margin-top:2rem;padding-top:1.1rem;border-top:1px solid rgba(255,255,255,.12);
+  font-size:.8rem;color:#8791b0;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* ===== Toast & Back to top ===== */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.65rem 1.1rem;border-radius:12px;
+  font-size:.86rem;opacity:0;pointer-events:none;transition:.3s;z-index:80;box-shadow:var(--shadow-hover);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:clamp(14px,2.4vw,28px);bottom:clamp(16px,2.6vw,30px);
+  width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--primary);color:#fff;font-size:1.05rem;box-shadow:0 10px 22px rgba(47,75,214,.34);
+  opacity:0;visibility:hidden;transition:.28s;z-index:70;
+}
+.to-top.show{opacity:1;visibility:visible}
+.to-top:hover{background:var(--primary-dark);transform:translateY(-3px)}
+
+/* ===== Responsive ===== */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:26px}
+  .hero-media{max-width:560px}
+  .two-col{grid-template-columns:1fr}
+  .cta-band{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    display:none;padding:.6rem clamp(14px,3vw,32px) 1rem;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.2rem}
+  .main-nav a{padding:.7rem .8rem;font-size:.95rem}
+  .header-cta{display:none}
+  .hero-stats{gap:1.4rem}
+  .hero-badge{right:8px;bottom:8px}
+  .video-grid{grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+}
+@media (max-width:520px){
+  body{font-size:.96rem}
+  .video-grid{grid-template-columns:1fr}
+  .host-list{grid-template-columns:1fr 1fr}
+  .host-card{padding:.9rem .7rem}
+  .host-card img{width:68px;height:68px}
+  .footer-grid{grid-template-columns:1fr}
+  .btn{padding:.68rem 1.05rem;font-size:.9rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="#top" class="logo" aria-label="主播视频网站首页">
+      <span class="logo-mark" aria-hidden="true">播</span>
+      <span>主播视频网站</span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#videos">直播回放</a></li>
+        <li><a href="#hosts">人气主播</a></li>
+        <li><a href="#guide">选片指南</a></li>
+        <li><a href="#insight">平台观察</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <button class="header-cta" type="button" id="joinBtn">主播入驻</button>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-tag"><i aria-hidden="true"></i>高清直播回放 · 每日更新</span>
+        <h1>在<em>主播视频网站</em>，把每一场好直播留下来</h1>
+        <p class="hero-lead">这里聚合了唱歌、舞蹈、乐器、游戏、户外与助眠等方向的主播内容。高清直播回放按主题归档，才艺短视频随时切到最精彩的片段，主播个人主页帮你把喜欢的声音和风格持续追更。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#videos">浏览精选回放</a>
+          <a class="btn btn-ghost" href="#guide">看选片指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12,600+</strong><span>已归档直播回放</span></div>
+          <div><strong>860+</strong><span>活跃主播主页</span></div>
+          <div><strong>26 类</strong><span>内容主题标签</span></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1590602847861-f357a9332bbc?auto=format&fit=crop&w=1000&q=80" alt="主播视频网站演播室内正在直播的女主播与设备布景" width="1000" height="750" loading="eager" decoding="async">
+        <div class="hero-badge"><b>4K</b><span>回放清晰度可选</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="videos" aria-labelledby="videosTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Featured Replays</span>
+        <h2 id="videosTitle">精选直播回放与才艺短视频</h2>
+        <p>按关键词实时筛选，也可以点标签快速切换主题。每条内容都带有主播风格标签、时长与互动数据，方便你在几分钟内判断是否值得点开。</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="search-box">
+          <label for="searchInput" class="visually-hidden" style="position:absolute;left:-9999px">搜索主播视频网站内容</label>
+          <input id="searchInput" type="search" placeholder="搜索主播名称、主题或关键词，如“翻唱”“爵士”…" autocomplete="off">
+        </div>
+        <div class="chips" role="group" aria-label="主题标签筛选">
+          <button class="chip active" type="button" data-tag="all">全部</button>
+          <button class="chip" type="button" data-tag="翻唱">翻唱</button>
+          <button class="chip" type="button" data-tag="舞蹈">舞蹈</button>
+          <button class="chip" type="button" data-tag="游戏">游戏</button>
+          <button class="chip" type="button" data-tag="户外">户外</button>
+          <button class="chip" type="button" data-tag="助眠">助眠</button>
+        </div>
+      </div>
+
+      <p class="result-hint" id="resultHint">正在展示全部精选内容。</p>
+
+      <div class="video-grid" id="videoGrid">
+
+        <article class="video-card" data-tags="翻唱 爵士" data-title="林晚秋 爵士翻唱专场">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=700&q=80" alt="主播林晚秋在主播视频网站演播室进行爵士翻唱直播" loading="lazy" decoding="async" width="700" height="438">
+            <span class="cat">翻唱</span>
+            <span class="dur">1:42:08</span>
+          </div>
+          <div class="card-body">
+            <h3>林晚秋 · 深夜爵士翻唱专场</h3>
+            <div class="card-meta"><span>主播：林晚秋</span><span>2.8 万次观看</span></div>
+            <p class="card-desc">整场以慢板爵士为主，中途穿插即兴清唱与观众点歌环节，后半段灯光调暗后的几首老歌是回放中弹幕最密集的部分。</p>
+            <div class="card-actions">
+              <button class="act" type="button" data-like="0">♡ <span class="n">312</span></button>
+              <button class="act" type="button" data-save>☆ 收藏</button>
+              <button class="act" type="button" data-copy>复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card" data-tags="舞蹈" data-title="苏念 街舞片段合集">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1524594152303-9fd13543fe6e?auto=format&fit=crop&w=700&q=80" alt="主播苏念在练舞房内展示街舞动作的短视频截图" loading="lazy" decoding="async" width="700" height="438">
+            <span class="cat">舞蹈</span>
+            <span class="dur">28:35</span>
+          </div>
+          <div class="card-body">
+            <h3>苏念 · 街舞基础动作拆解与串烧</h3>
+            <div class="card-meta"><span>主播：苏念</span><span>1.6 万次观看</span></div>
+            <p class="card-desc">把一节课的舞蹈内容拆成逐拍讲解，适合跟练。结尾的完整串烧段落节奏稳定，适合当作日常练习的参考视频。</p>
+            <div class="card-actions">
+              <button class="act" type="button" data-like="0">♡ <span class="n">198</span></button>
+              <button class="act" type="button" data-save>☆ 收藏</button>
+              <button class="act" type="button" data-copy>复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card" data-tags="游戏" data-title="阿澈 竞技游戏教学">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=700&q=80" alt="主播阿澈在双屏设备前进行竞技游戏直播的界面照片" loading="lazy" decoding="async" width="700" height="438">
+            <span class="live">正在直播</span>
+            <span class="dur">进行中</span>
+          </div>
+          <div class="card-body">
+            <h3>阿澈 · 竞技游戏对线思路讲解</h3>
+            <div class="card-meta"><span>主播：阿澈</span><span>5.2 万次观看</span></div>
+            <p class="card-desc">边打边讲的耐心型主播，重点讲对线期判断和资源分配，回放里保留了大量语音复盘内容，适合想上分的观众反复看。</p>
+            <div class="card-actions">
+              <button class="act" type="button" data-like="0">♡ <span class="n">436</span></button>
+              <button class="act" type="button" data-save>☆ 收藏</button>
+              <button class="act" type="button" data-copy>复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card" data-tags="户外" data-title="夏至 城市夜骑">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=700&q=80" alt="主播夏至在城市夜市街区进行户外探店直播的画面" loading="lazy" decoding="async" width="700" height="438">
+            <span class="cat">户外</span>
+            <span class="dur">2:06:41</span>
+          </div>
+          <div class="card-body">
+            <h3>夏至 · 城市夜市探店夜骑</h3>
+            <div class="card-meta"><span>主播：夏至</span><span>3.4 万次观看</span></div>
+            <p class="card-desc">从傍晚骑到深夜，沿路介绍几家小馆子和街角书店，镜头稳定、讲解节奏松弛，是很多观众睡前必看的户外回放。</p>
+            <div class="card-actions">
+              <button class="act" type="button" data-like="0">♡ <span class="n">275</span></button>
+              <button class="act" type="button" data-save>☆ 收藏</button>
+              <button class="act" type="button" data-copy>复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card" data-tags="助眠 翻唱" data-title="温以安 木吉他助眠">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1510915361894-db8b60106cb1?auto=format&fit=crop&w=700&q=80" alt="主播温以安手持木吉他进行低音助眠弹唱的直播截图" loading="lazy" decoding="async" width="700" height="438">
+            <span class="cat">助眠</span>
+            <span class="dur">3:12:00</span>
+          </div>
+          <div class="card-body">
+            <h3>温以安 · 木吉他低语弹唱三小时</h3>
+            <div class="card-meta"><span>主播：温以安</span><span>4.1 万次观看</span></div>
+            <p class="card-desc">低音量、低语速的弹唱专场，几乎全程不插入广告口播。回放提供纯音频模式，方便在电脑旁当作背景声音循环播放。</p>
+            <div class="card-actions">
+              <button class="act" type="button" data-like="0">♡ <span class="n">521</span></button>
+              <button class="act" type="button" data-save>☆ 收藏</button>
+              <button class="act" type="button" data-copy>复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card" data-tags="游戏 户外" data-title="林间 生活模拟类游戏">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1560253023-3ec5d502959f?auto=format&fit=crop&w=700&q=80" alt="主播林间在木质风格场景中进行生活模拟类游戏直播" loading="lazy" decoding="async" width="700" height="438">
+            <span class="cat">游戏</span>
+            <span class="dur">1:18:22</span>
+          </div>
+          <div class="card-body">
+            <h3>林间 · 慢节奏生活模拟游戏实况</h3>
+            <div class="card-meta"><span>主播：林间</span><span>9,800 次观看</span></div>
+            <p class="card-desc">没有高强度对抗，更多是和弹幕闲聊、布置小院子。回放剪掉了长时间挂机段，保留了完整剧情推进与几处即兴吐槽。</p>
+            <div class="card-actions">
+              <button class="act" type="button" data-like="0">♡ <span class="n">142</span></button>
+              <button class="act" type="button" data-save>☆ 收藏</button>
+              <button class="act" type="button" data-copy>复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card" data-tags="翻唱" data-title="陈序 民谣点歌">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=700&q=80" alt="主播陈序在话筒前进行民谣点歌直播的视频封面" loading="lazy" decoding="async" width="700" height="438">
+            <span class="cat">翻唱</span>
+            <span class="dur">55:14</span>
+          </div>
+          <div class="card-body">
+            <h3>陈序 · 民谣点歌弹唱夜</h3>
+            <div class="card-meta"><span>主播：陈序</span><span>2.1 万次观看</span></div>
+            <p class="card-desc">全场根据观众点单临时排序，每唱完一首会简单聊两句歌曲背景。回放评论区里整理出了完整歌单，方便直接跳段收听。</p>
+            <div class="card-actions">
+              <button class="act" type="button" data-like="0">♡ <span class="n">263</span></button>
+              <button class="act" type="button" data-save>☆ 收藏</button>
+              <button class="act" type="button" data-copy>复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card" data-tags="舞蹈 户外" data-title="江月 广场舞教学">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?auto=format&fit=crop&w=700&q=80" alt="主播江月在户外空地示范广场舞动作的直播画面" loading="lazy" decoding="async" width="700" height="438">
+            <span class="cat">舞蹈</span>
+            <span class="dur">41:07</span>
+          </div>
+          <div class="card-body">
+            <h3>江月 · 户外广场舞跟练直播</h3>
+            <div class="card-meta"><span>主播：江月</span><span>1.2 万次观看</span></div>
+            <p class="card-desc">面向中老年观众的慢速教学专场，每个八拍都会正面加背面示范，口令清晰，适合投到电视上跟着一起活动。</p>
+            <div class="card-actions">
+              <button class="act" type="button" data-like="0">♡ <span class="n">176</span></button>
+              <button class="act" type="button" data-save>☆ 收藏</button>
+              <button class="act" type="button" data-copy>复制链接</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="hosts" aria-labelledby="hostsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Hosts</span>
+        <h2 id="hostsTitle">人气主播与他们的个人主页</h2>
+        <p>主播视频网站为每位主播保留完整的作品序列：直播回放、才艺短视频、固定更新时段和观众常问的问题都集中在主页，点进去就能一次看完。</p>
+      </div>
+      <div class="host-list">
+        <article class="host-card">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=300&q=80" alt="主播林晚秋的个人头像，微笑侧光人像" loading="lazy" decoding="async" width="300" height="300">
+          <h3>林晚秋</h3>
+          <p class="role">爵士翻唱主播</p>
+          <p>每周二、五晚间固定开播，擅长老歌改编与即兴清唱，回放字幕由她本人校对。</p>
+          <div class="host-tags"><span>翻唱</span><span>爵士</span><span>深夜场</span></div>
+        </article>
+        <article class="host-card">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=300&q=80" alt="主播阿澈的个人头像，戴耳机的游戏主播形象" loading="lazy" decoding="async" width="300" height="300">
+          <h3>阿澈</h3>
+          <p class="role">竞技游戏主播</p>
+          <p>讲解细致、情绪稳定，回放时长普遍在九十分钟以上，适合边听边复盘。</p>
+          <div class="host-tags"><span>游戏</span><span>教学</span><span>复盘</span></div>
+        </article>
+        <article class="host-card">
+          <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=300&q=80" alt="主播苏念的个人头像，练舞房灯光下的正面肖像" loading="lazy" decoding="async" width="300" height="300">
+          <h3>苏念</h3>
+          <p class="role">舞蹈与跟练主播</p>
+          <p>把舞蹈拆成可跟拍的短段落，短视频更新频率高，长回放留给完整课堂内容。</p>
+          <div class="host-tags"><span>舞蹈</span><span>跟练</span><span>短视频</span></div>
+        </article>
+        <article class="host-card">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=80" alt="主播夏至的个人头像，户外街景中的男性形象" loading="lazy" decoding="async" width="300" height="300">
+          <h3>夏至</h3>
+          <p class="role">户外探店主播</p>
+          <p>路线规划清晰、镜头不晃，走播类内容偏生活感，是深夜户外栏目的常驻主播。</p>
+          <div class="host-tags"><span>户外</span><span>探店</span><span>夜骑</span></div>
+        </article>
+      </div>
+
+      <div class="stats-band" style="margin-top:clamp(20px,3vw,34px)">
+        <div class="stat"><strong>98.7%</strong><span>回放播放成功率</span></div>
+        <div class="stat"><strong>&lt;1.2s</strong><span>首帧平均加载时间</span></div>
+        <div class="stat"><strong>4 档</strong><span>清晰度自动切换</span></div>
+        <div class="stat"><strong>30 天</strong><span>原画回放保留期</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="container">
+      <div class="two-col">
+        <div class="prose">
+          <div class="section-head">
+            <span class="eyebrow">How To Watch</span>
+            <h2 id="guideTitle">怎么用好主播视频网站的四个习惯</h2>
+            <p>内容越多，越需要一套自己的筛选方法。下面几条来自长期观众的整理，能明显减少“点开三秒就退出”的情况。</p>
+          </div>
+          <h3>先看时长，再看标签</h3>
+          <p>直播回放通常分三类：三十分钟以内的剪辑片段、一小时左右的单场内容、两小时以上的长直播。想快速了解一位主播，先看剪辑片段；想沉浸式陪伴，就直接挑长直播。标签则是第二层筛选，把“翻唱”“舞蹈”“游戏”“户外”“助眠”这几个主题与自己的当下状态对上，命中率会高很多。</p>
+          <h3>善用关键词搜索而不是主页翻页</h3>
+          <p>主播视频网站的搜索框支持主播名、主题词和作品关键词的组合检索。比如输入“爵士 翻唱”，可以直接命中林晚秋的专场回放；输入“跟练”，则会过滤出适合起身活动的舞蹈内容。搜索会实时过滤卡片，不需要刷新页面。</p>
+          <h3>把喜欢的内容收藏起来</h3>
+          <p>收藏是比点赞更长期的整理方式。卡片上的收藏按钮会记住状态，方便你之后在收藏列表里集中回看。同一个主播的多场内容，也建议用收藏代替“稍后再看”，避免记忆负担。</p>
+          <h3>弹幕密度当参考，但别当结论</h3>
+          <p>弹幕密集的段落往往是最容易出彩的瞬间，但冷门主题的优质回放弹幕通常不多。判断内容是否值得看，还是以主播的更新稳定性、回放的清晰度与完播率为主。</p>
+        </div>
+        <ul class="checklist" aria-label="观看主播视频的实用建议">
+          <li>开播提醒：关注主播主页后，可在固定时段收到开播提示。</li>
+          <li>清晰度选择：网络波动时自动降到标清，画面不卡顿优先。</li>
+          <li>纯音频模式：助眠与读书类回放可切换音频，省流量也更安静。</li>
+          <li>倍速播放：教学类内容建议 1.25 倍速，跟练类保持原速。</li>
+          <li>复制链接：把回放地址粘贴到聊天窗口，对方打开即可直接看。</li>
+          <li>进度记忆：长回放自动记住上次观看位置，跨设备也能续播。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="insight" aria-labelledby="insightTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Platform Notes</span>
+        <h2 id="insightTitle">平台观察：主播内容正在发生的变化</h2>
+        <p>从回放数据与观众反馈里，可以看到几个比较稳定的趋势，它们也在影响我们如何整理频道与推荐内容。</p>
+      </div>
+      <div class="video-grid">
+        <article class="panel" style="padding:1.15rem">
+          <h3>长内容回归，回放价值被重新认识</h3>
+          <p style="font-size:.9rem;color:var(--ink-soft)">过去观众更偏好几十秒的高光剪辑，现在越来越多的人愿意完整看完一场直播回放。助眠、读书、乐器练习和慢节奏游戏是长回放占比最高的几类，主播也因此更重视直播过程中的完整叙事，而不是只想着制造单个爆点。</p>
+        </article>
+        <article class="panel" style="padding:1.15rem">
+          <h3>垂直才艺比泛娱乐更容易沉淀观众</h3>
+          <p style="font-size:.9rem;color:var(--ink-soft)">只做某一类才艺的主播，平均完播率明显更高。爵士翻唱、街舞基础、木吉他弹唱这类方向，虽然单场观看人数未必最多，但观众回头率高，主播个人主页的收藏量也更集中。</p>
+        </article>
+        <article class="panel" style="padding:1.15rem">
+          <h3>清晰度与稳定性成了基础门槛</h3>
+          <p style="font-size:.9rem;color:var(--ink-soft)">观众对画面卡顿的容忍度越来越低。我们统计发现，首帧加载时间超过两秒的回放，退出率会明显上升。因此主播视频网站现在默认提供四档清晰度，并在网络波动时优先保流畅。</p>
+        </article>
+        <article class="panel" style="padding:1.15rem">
+          <h3>主播主页承担了更多“作品集”功能</h3>
+          <p style="font-size:.9rem;color:var(--ink-soft)">观众不再只看单条内容，而是习惯先点进主播主页，看更新节奏和最近几场回放，再决定是否关注。主页的作品序列因此被重新设计，把长回放和短视频放在同一时间轴上，减少翻找成本。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">关于主播视频网站的常见问题</h2>
+        <p>下面整理了观众和主播提问最多的问题，点击标题即可展开答案。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">直播回放一般会保留多久？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>普通清晰度的回放默认保留三十天，原画质回放在主播开启长期归档后会继续保留。热门场次和收藏量较高的内容，会进入长期精选区，不参与统一清理。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">没有声音或画面卡顿怎么办？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>先确认网页标签页没有被浏览器静音，再尝试手动切换清晰度。如果仍然卡顿，建议关闭同页的其他视频播放，或在网络设置里把自动清晰度调低一档。助眠类回放可切换到纯音频模式，稳定性会更好。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">怎样第一时间看到主播开播？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>进入主播个人主页后点击关注，即可按主播的固定开播时段收到提醒推送。提醒会说明开播主题，方便判断是否值得立刻进入。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">收藏和点赞有什么区别？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>点赞表达当下的喜欢，会直接影响这条回放的热度排序；收藏则把你真正想再看的内容集中起来，方便之后回看。对长回放，建议使用收藏。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">主播如何申请入驻与开播？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>通过页面右上角的入驻入口提交基本信息与内容方向即可。审核通过后，平台会协助完成设备测试、画面构图建议与首场直播的时间安排，避免开播时手忙脚乱。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="ctaTitle">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2 id="ctaTitle">有才艺，就来主播视频网站开播</h2>
+          <p>无论是唱歌、舞蹈、乐器、游戏还是户外探店，把固定时段留出来，剩下的交给我们整理成可回看的作品集。留下联系方式，我们会把入驻说明和首播准备清单发给你。</p>
+        </div>
+        <form class="cta-form" id="joinForm" novalidate>
+          <label for="joinContact" style="position:absolute;left:-9999px">联系方式</label>
+          <input id="joinContact" type="text" inputmode="email" placeholder="邮箱或手机号" required>
+          <button type="submit">获取入驻说明</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>主播视频网站</h4>
+        <p>聚合高清直播回放、主播才艺短视频与主播个人主页的内容平台。我们把直播里最好的部分留下来，让每一场好内容都能被反复看到。</p>
+      </div>
+      <div>
+        <h4>内容频道</h4>
+        <ul>
+          <li><a href="#videos">直播回放</a></li>
+          <li><a href="#hosts">人气主播</a></li>
+          <li><a href="#guide">选片指南</a></li>
+          <li><a href="#insight">平台观察</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助与支持</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#top">回到顶部</a></li>
+          <li><a href="#joinForm">主播入驻</a></li>
+          <li><a href="#videos">内容搜索</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与更新</h4>
+        <ul>
+          <li><a href="mailto:hello@zhubo-video.example">hello@zhubo-video.example</a></li>
+          <li><a href="#videos">每日推荐回放</a></li>
+          <li><a href="#hosts">新晋主播推荐</a></li>
+          <li><a href="#insight">月度内容榜单</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 主播视频网站 · 专注高清直播回放与主播才艺短视频</span>
+      <span>内容仅供观看与分享，主播作品版权归创作者所有</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" type="button" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    if(!toastEl) return;
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.querySelector('.nav-toggle');
+  var mainNav = document.getElementById('mainNav');
+  if(navToggle && mainNav){
+    navToggle.addEventListener('click', function(){
+      var open = mainNav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      navToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+    });
+    mainNav.addEventListener('click', function(e){
+      if(e.target.tagName === 'A'){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+    });
+  }
+
+  /* 搜索 + 标签筛选 */
+  var grid = document.getElementById('videoGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.video-card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput = document.getElementById('searchInput');
+  var hint = document.getElementById('resultHint');
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '').toLowerCase();
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var text = (card.textContent || '').toLowerCase();
+      var tagOk = currentTag === 'all' || tags.indexOf(currentTag.toLowerCase()) !== -1;
+      var qOk = q === '' || title.indexOf(q) !== -1 || tags.indexOf(q) !== -1 || text.indexOf(q) !== -1;
+      var show = tagOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    var oldEmpty = grid.querySelector('.empty-state');
+    if(oldEmpty) oldEmpty.remove();
+    if(shown === 0){
+      var empty = document.createElement('div');
+      empty.className = 'empty-state';
+      empty.textContent = '没有找到匹配的内容，换一个关键词或切换标签试试。';
+      grid.appendChild(empty);
+      hint.textContent = '当前筛选条件下暂无结果。';
+    }else{
+      hint.textContent = '共找到 ' + shown + ' 条相关内容' + (currentTag === 'all' ? '' : '（标签：' + currentTag + '）') + (q ? '（关键词：' + searchInput.value.trim() + '）' : '') + '。';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentTag = chip.getAttribute('data-tag') || 'all';
+      applyFilter();
+    });
+  });
+
+  if(searchInput){
+    var debounce = null;
+    searchInput.addEventListener('input', function(){
+      clearTimeout(debounce);
+      debounce = setTimeout(applyFilter, 140);
+    });
+  }
+
+  /* 点赞、收藏、复制 */
+  grid.addEventListener('click', function(e){
+    var btn = e.target.closest('button');
+    if(!btn) return;
+
+    if(btn.hasAttribute('data-like')){
+      var liked = btn.classList.toggle('liked');
+      var numEl = btn.querySelector('.n');
+      var base = numEl ? parseInt(numEl.textContent, 10) || 0 : 0;
+      if(numEl){
+        numEl.textContent = liked ? base + 1 : Math.max(base - 1, 0);
+      }
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      toast(liked ? '已点赞这条主播回放' : '已取消点赞');
+    }
+
+    if(btn.hasAttribute('data-save')){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      toast(saved ? '已加入收藏，稍后可回看' : '已从收藏中移除');
+    }
+
+    if(btn.hasAttribute('data-copy')){
+      var card = btn.closest('.video-card');
+      var title = card ? card.getAttribute('data-title') : '主播视频网站';
+      var link = location.href.split('#')[0] + '#videos';
+      var done = function(){
+        btn.classList.add('copied');
+        btn.textContent = '✓ 已复制';
+        toast('链接已复制：' + title);
+        setTimeout(function(){
+          btn.classList.remove('copied');
+          btn.textContent = '复制链接';
+        }, 2000);
+      };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(done).catch(function(){
+          fallbackCopy(link); done();
+        });
+      }else{
+        fallbackCopy(link); done();
+      }
+    }
+  });
+
+  function fallbackCopy(text){
+    try{
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand('copy');
+      document.body.removeChild(ta);
+    }catch(err){}
+  }
+
+  /* FAQ 折叠 */
+  var faqItems = Array.prototype.slice.call(document.querySelectorAll('.faq-item'));
+  faqItems.forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    if(!q || !a) return;
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      faqItems.forEach(function(other){
+        other.classList.remove('open');
+        var oq = other.querySelector('.faq-q');
+        var oa = other.querySelector('.faq-a');
+        if(oq) oq.setAttribute('aria-expanded','false');
+        if(oa) oa.style.maxHeight = '0px';
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+        a.style.maxHeight = a.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* 入驻入口 */
+  var joinBtn = document.getElementById('joinBtn');
+  var joinInput = document.getElementById('joinContact');
+  if(joinBtn){
+    joinBtn.addEventListener('click', function(){
+      var target = document.getElementById('ctaTitle');
+      if(target) target.scrollIntoView({behavior:'smooth', block:'center'});
+      if(joinInput) setTimeout(function(){ joinInput.focus(); }, 500);
+    });
+  }
+  var joinForm = document.getElementById('joinForm');
+  if(joinForm){
+    joinForm.addEventListener('submit', function(e){
+      e.preventDefault();
+      var v = (joinInput.value || '').trim();
+      if(v.length < 5){
+        toast('请填写有效的邮箱或手机号');
+        joinInput.focus();
+        return;
+      }
+      toast('已收到，入驻说明将发送至 ' + v);
+      joinForm.reset();
+    });
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){
+      toTop.classList.add('show');
+    }else{
+      toTop.classList.remove('show');
+    }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a'));
+  var sections = navLinks.map(function(a){
+    return document.querySelector(a.getAttribute('href'));
+  }).filter(Boolean);
+  if('IntersectionObserver' in window && sections.length){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
